@@ -1,0 +1,26 @@
+name: flutter_dio_client
+description: >-
+  A pre-configured Dio HTTP client for Flutter apps. Includes DioSingleton,
+  HTTP helper methods (get, post, put, patch, delete), and NetworkConstants —
+  the network boilerplate you copy into every project, now in one dependency.
+version: 1.0.0
+homepage: https://github.com/Rasel2510/flutter_dio_client
+repository: https://github.com/Rasel2510/flutter_dio_client
+issue_tracker: https://github.com/Rasel2510/flutter_dio_client/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  dio: ">=5.4.0 <6.0.0"
+  dio_ansi_logger: ">=1.0.3 <2.0.0"
+
+dev_dependencies:
+  lints: ">=3.0.0"
+  test: ">=1.24.0"
+
+topics:
+  - dio
+  - networking
+  - http
+  - flutter
